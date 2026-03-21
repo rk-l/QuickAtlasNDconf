@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Test / CI
+.pytest_cache/
+.coverage
+htmlcov/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Dev notes (internal)
+tasks/
+
+# Data files (not versioned)
+*.nd2
+*.npy
+*.npz
+*.nrrd
+*.tif
+*.tiff
+
+# Logs / output
+*.csv
+*.log
+
+# Environment
+.env
